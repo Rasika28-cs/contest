@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>contest</title>
+ <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="puzzle-box">
+    <h1>Alias Word Puzzle</h1>
+    <p>A strange alias appeared repeatedly in the suspect’s online activity.</p>
+    <p><strong>It starts with ‘A’ and ends with ‘A’.</strong></p>
+    <p>Find this alias to proceed.</p> 
+    <div class="password-box">
+      <input type="password" id="answer" placeholder="Enter password">
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+  </div>
+
+ <script>
+  function checkAnswer() {
+   let password = document.getElementById("answer").value;
+   let correctPassword = "AURORA"; // ✅ set your password here
+
+   if (password === correctPassword) {
+    window.location.href = "index4.html"; // go to next page
+   } else {
+    alert("Wrong password! Try again.");
+   }
+  }
+ </script>
+</body>
+
+</html>

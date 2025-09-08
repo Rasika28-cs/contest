@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>contest</title>
+ <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="puzzle-box">
+    <h1>Social Media Footprints</h1>
+    <p>The suspect has scattered traces of their life across digital platforms.</p>
+    <p>The answer you need is hidden when you connect the information from these posts.</p>
+    <p><strong>Clue : It's a number.</strong></p>
+    
+    <div class="password-box">
+      <input type="password" id="answer" placeholder="Enter password">
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+    <div class="link">
+      <a href="index6.html" style="color:#584608; ">click here for hints </a>
+    </div>
+
+  </div>
+  
+
+ <script>
+  function checkAnswer() {
+   let password = document.getElementById("answer").value;
+   let correctPassword = "20"; // ✅ set your password here
+
+   if (password === correctPassword) {
+    window.location.href = "index2.html"; // go to next page
+   } else {
+    alert("Wrong password! Try again.");
+   }
+  }
+ </script>
+</body>
+
+</html>

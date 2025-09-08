@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>contest</title>
+ <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="puzzle-box">
+    <h1>Logical Arrangement Puzzle</h1>
+    <p>Our surveillance mapped the suspects’ positions. Only one clue will take you forward:</p>
+    <p>B is left to A<br>
+       D is left to B<br>
+       C is at the extreme right</p>
+    <p><strong>Who is standing in the middle?</strong></p>
+    
+    <div class="password-box">
+      <input type="password" id="answer" placeholder="Enter password">
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+  </div>
+
+ <script>
+  function checkAnswer() {
+   let password = document.getElementById("answer").value;
+   let correctPassword = "A"; // ✅ set your password here
+
+   if (password === correctPassword) {
+    window.location.href = "index5.html"; // go to next page
+   } else {
+    alert("Wrong password! Try again.");
+   }
+  }
+ </script>
+</body>
+
+</html>

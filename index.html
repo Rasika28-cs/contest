@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+ <meta charset="UTF-8">
+ <meta http-equiv="X-UA-Compatible" content="IE=edge">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>contest</title>
+ <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+  <div class="puzzle-box">
+    <h1>ASCII Puzzle</h1>
+    <p>We intercepted a suspicious code. The numbers below may unlock the identity of a key person involved in this case. Decode them carefully</p>
+    <p><strong>75 69 84 90 73 65</strong></p>
+    
+    <div class="password-box">
+      <input type="password" id="answer" placeholder="Enter password">
+      <button onclick="checkAnswer()">Submit</button>
+    </div>
+  </div>
+
+ <script>
+  function checkAnswer() {
+   let password = document.getElementById("answer").value;
+   let correctPassword = "KETZIA"; // ✅ set your password here
+
+   if (password === correctPassword) {
+    window.location.href = "index1.html"; // go to next page
+   } else {
+    alert("Wrong password! Try again.");
+   }
+  }
+ </script>
+</body>
+
+</html>
